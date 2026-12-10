@@ -1,0 +1,91 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #17121f;
+    color: white;
+}
+
+header {
+    background: #2b1738;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #ff69b4;
+}
+
+header input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+}
+
+main {
+    padding: 25px;
+}
+
+.player-section {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    max-height: 450px;
+    background: black;
+    border-radius: 12px;
+}
+
+.player-section h2 {
+    margin: 15px;
+}
+
+.library {
+    margin-top: 35px;
+}
+
+.library h2 {
+    margin-bottom: 15px;
+}
+
+#videoUpload {
+    margin-bottom: 20px;
+}
+
+#videoList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.video-card {
+    background: #30243b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.video-card button {
+    background: #e83e8c;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.video-card button:hover {
+    background: #ff69b4;
+}

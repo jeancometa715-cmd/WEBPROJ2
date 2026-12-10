@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Streaming App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>VideoStream</h1>
+        <input type="text" id="searchInput" placeholder="Search videos...">
+    </header>
+
+    <main>
+        <section class="player-section">
+            <video id="videoPlayer" controls>
+                Your browser does not support video playback.
+            </video>
+            <h2 id="videoTitle">Select a video to play</h2>
+        </section>
+
+        <section class="library">
+            <h2>My Video Library</h2>
+
+            <input type="file" id="videoUpload" accept="video/*">
+
+            <div id="videoList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
